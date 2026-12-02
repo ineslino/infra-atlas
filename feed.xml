@@ -6,7 +6,39 @@
     <atom:link href="https://infraatlas.dev/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A neutral, sourced changelog of cloud infrastructure — new instance families, regions, withdrawals and price moves across AWS, Azure, GCP, OCI and OVHcloud.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 25 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>AWS EC2 · new family i9g</title>
+      <link>https://infraatlas.dev/ec2/</link>
+      <guid isPermaLink="false">420660423c739154e21196f27ba5c862</guid>
+      <category>family-added</category>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <description>AWS EC2 · new family i9g</description>
+    </item>
+    <item>
+      <title>AWS EC2 · new family i9ge</title>
+      <link>https://infraatlas.dev/ec2/</link>
+      <guid isPermaLink="false">fe0583974bb1ad10b49d2dc4ab50e8e2</guid>
+      <category>family-added</category>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <description>AWS EC2 · new family i9ge</description>
+    </item>
+    <item>
+      <title>AWS EC2 · new family x9g</title>
+      <link>https://infraatlas.dev/ec2/</link>
+      <guid isPermaLink="false">3e57a7259f2efe1b62c15430d9c80014</guid>
+      <category>family-added</category>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <description>AWS EC2 · new family x9g</description>
+    </item>
+    <item>
+      <title>AWS EC2 · new family x9gd</title>
+      <link>https://infraatlas.dev/ec2/</link>
+      <guid isPermaLink="false">c54021dacd1f3e3b4340452643b2d437</guid>
+      <category>family-added</category>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <description>AWS EC2 · new family x9gd</description>
+    </item>
     <item>
       <title>AWS EC2 · new family trn3</title>
       <link>https://infraatlas.dev/ec2/</link>
