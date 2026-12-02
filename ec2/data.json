@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-25T17:01:19Z",
+  "generated": "2026-12-02T01:55:27Z",
   "source": "ec2instances.info (Vantage) — public dataset, no credentials",
   "currency": "USD",
   "priceRef": "us-east-1",
@@ -6350,6 +6350,198 @@
         "eu-west-3",
         "us-east-1",
         "us-east-2",
+        "us-west-2"
+      ]
+    },
+    {
+      "key": "i9g",
+      "cat": "storage",
+      "arch": "arm",
+      "vendor": "Graviton5",
+      "desc": "Storage optimized · AWS Graviton5 Processor",
+      "clock": "3.3 GHz",
+      "sizes": [
+        "large",
+        "xlarge",
+        "2xlarge",
+        "4xlarge",
+        "8xlarge",
+        "12xlarge",
+        "16xlarge",
+        "24xlarge",
+        "48xlarge",
+        "metal-48xl"
+      ],
+      "specs": {
+        "large": {
+          "vcpu": 2,
+          "mem": 16,
+          "price": 0.2059,
+          "storage": "468 GB NVMe SSD",
+          "net": "Up to 25 Gigabit"
+        },
+        "xlarge": {
+          "vcpu": 4,
+          "mem": 32,
+          "price": 0.4118,
+          "storage": "937 GB NVMe SSD",
+          "net": "Up to 25 Gigabit"
+        },
+        "2xlarge": {
+          "vcpu": 8,
+          "mem": 64,
+          "price": 0.8236,
+          "storage": "1875 GB NVMe SSD",
+          "net": "Up to 25 Gigabit"
+        },
+        "4xlarge": {
+          "vcpu": 16,
+          "mem": 128,
+          "price": 1.6472,
+          "storage": "2 × 1875 GB NVMe SSD",
+          "net": "Up to 25 Gigabit"
+        },
+        "8xlarge": {
+          "vcpu": 32,
+          "mem": 256,
+          "price": 3.2944,
+          "storage": "4 × 1875 GB NVMe SSD",
+          "net": "50 Gigabit"
+        },
+        "12xlarge": {
+          "vcpu": 48,
+          "mem": 384,
+          "price": 4.9416,
+          "storage": "2 × 5625 GB NVMe SSD",
+          "net": "75 Gigabit"
+        },
+        "16xlarge": {
+          "vcpu": 64,
+          "mem": 512,
+          "price": 6.5888,
+          "storage": "8 × 1875 GB NVMe SSD",
+          "net": "100 Gigabit"
+        },
+        "24xlarge": {
+          "vcpu": 96,
+          "mem": 768,
+          "price": 9.8832,
+          "storage": "4 × 5625 GB NVMe SSD",
+          "net": "150 Gigabit"
+        },
+        "48xlarge": {
+          "vcpu": 192,
+          "mem": 1536,
+          "price": 19.7664,
+          "storage": "8 × 5625 GB NVMe SSD",
+          "net": "300 Gigabit"
+        },
+        "metal-48xl": {
+          "vcpu": 192,
+          "mem": 1536,
+          "price": 19.7664,
+          "storage": "8 × 5625 GB NVMe SSD",
+          "net": "300 Gigabit"
+        }
+      },
+      "in": [
+        "us-east-1",
+        "us-west-2"
+      ]
+    },
+    {
+      "key": "i9ge",
+      "cat": "storage",
+      "arch": "arm",
+      "vendor": "Graviton5",
+      "desc": "Storage optimized · AWS Graviton5 Processor",
+      "clock": "3.3 GHz",
+      "sizes": [
+        "large",
+        "xlarge",
+        "2xlarge",
+        "3xlarge",
+        "6xlarge",
+        "12xlarge",
+        "18xlarge",
+        "24xlarge",
+        "48xlarge",
+        "metal-48xl"
+      ],
+      "specs": {
+        "large": {
+          "vcpu": 2,
+          "mem": 16,
+          "price": 0.2729,
+          "storage": "1250 GB NVMe SSD",
+          "net": "Up to 25 Gigabit"
+        },
+        "xlarge": {
+          "vcpu": 4,
+          "mem": 32,
+          "price": 0.5458,
+          "storage": "2500 GB NVMe SSD",
+          "net": "Up to 25 Gigabit"
+        },
+        "2xlarge": {
+          "vcpu": 8,
+          "mem": 64,
+          "price": 1.0916,
+          "storage": "2 × 2500 GB NVMe SSD",
+          "net": "Up to 25 Gigabit"
+        },
+        "3xlarge": {
+          "vcpu": 12,
+          "mem": 96,
+          "price": 1.6374,
+          "storage": "7500 GB NVMe SSD",
+          "net": "Up to 25 Gigabit"
+        },
+        "6xlarge": {
+          "vcpu": 24,
+          "mem": 192,
+          "price": 3.2748,
+          "storage": "2 × 7500 GB NVMe SSD",
+          "net": "37.5 Gigabit"
+        },
+        "12xlarge": {
+          "vcpu": 48,
+          "mem": 384,
+          "price": 6.5496,
+          "storage": "4 × 7500 GB NVMe SSD",
+          "net": "75 Gigabit"
+        },
+        "18xlarge": {
+          "vcpu": 72,
+          "mem": 576,
+          "price": 9.8244,
+          "storage": "6 × 7500 GB NVMe SSD",
+          "net": "112.5 Gigabit"
+        },
+        "24xlarge": {
+          "vcpu": 96,
+          "mem": 768,
+          "price": 13.0992,
+          "storage": "8 × 7500 GB NVMe SSD",
+          "net": "150 Gigabit"
+        },
+        "48xlarge": {
+          "vcpu": 192,
+          "mem": 1536,
+          "price": 26.1984,
+          "storage": "8 × 15000 GB NVMe SSD",
+          "net": "300 Gigabit"
+        },
+        "metal-48xl": {
+          "vcpu": 192,
+          "mem": 1536,
+          "price": 26.1984,
+          "storage": "8 × 15000 GB NVMe SSD",
+          "net": "300 Gigabit"
+        }
+      },
+      "in": [
+        "us-east-1",
         "us-west-2"
       ]
     },
@@ -16738,6 +16930,173 @@
         "sa-east-1",
         "us-east-1",
         "us-east-2",
+        "us-west-2"
+      ]
+    },
+    {
+      "key": "x9g",
+      "cat": "memory",
+      "arch": "arm",
+      "vendor": "Graviton5",
+      "desc": "Memory optimized · AWS Graviton5 Processor",
+      "clock": "3.3 GHz",
+      "sizes": [
+        "medium",
+        "large",
+        "xlarge",
+        "2xlarge",
+        "4xlarge",
+        "12xlarge",
+        "24xlarge",
+        "48xlarge",
+        "metal-48xl"
+      ],
+      "specs": {
+        "medium": {
+          "vcpu": 1,
+          "mem": 16,
+          "price": 0.1221,
+          "net": "Up to 15 Gigabit"
+        },
+        "large": {
+          "vcpu": 2,
+          "mem": 32,
+          "price": 0.2442,
+          "net": "Up to 15 Gigabit"
+        },
+        "xlarge": {
+          "vcpu": 4,
+          "mem": 64,
+          "price": 0.4885,
+          "net": "Up to 15 Gigabit"
+        },
+        "2xlarge": {
+          "vcpu": 8,
+          "mem": 128,
+          "price": 0.977,
+          "net": "Up to 17 Gigabit"
+        },
+        "4xlarge": {
+          "vcpu": 16,
+          "mem": 256,
+          "price": 1.9539,
+          "net": "Up to 17 Gigabit"
+        },
+        "12xlarge": {
+          "vcpu": 48,
+          "mem": 768,
+          "price": 5.8618,
+          "net": "25 Gigabit"
+        },
+        "24xlarge": {
+          "vcpu": 96,
+          "mem": 1536,
+          "price": 11.7235,
+          "net": "50 Gigabit"
+        },
+        "48xlarge": {
+          "vcpu": 192,
+          "mem": 3072,
+          "price": 23.447,
+          "net": "100 Gigabit"
+        },
+        "metal-48xl": {
+          "vcpu": 192,
+          "mem": 3072,
+          "price": 23.447,
+          "net": "100 Gigabit"
+        }
+      },
+      "in": [
+        "us-east-1",
+        "us-west-2"
+      ]
+    },
+    {
+      "key": "x9gd",
+      "cat": "memory",
+      "arch": "arm",
+      "vendor": "Graviton5",
+      "desc": "Memory optimized · AWS Graviton5 Processor",
+      "clock": "3.3 GHz",
+      "sizes": [
+        "medium",
+        "large",
+        "xlarge",
+        "2xlarge",
+        "4xlarge",
+        "12xlarge",
+        "24xlarge",
+        "48xlarge",
+        "metal-48xl"
+      ],
+      "specs": {
+        "medium": {
+          "vcpu": 1,
+          "mem": 16,
+          "price": 0.1404,
+          "storage": "59 GB NVMe SSD",
+          "net": "Up to 15 Gigabit"
+        },
+        "large": {
+          "vcpu": 2,
+          "mem": 32,
+          "price": 0.2809,
+          "storage": "118 GB NVMe SSD",
+          "net": "Up to 15 Gigabit"
+        },
+        "xlarge": {
+          "vcpu": 4,
+          "mem": 64,
+          "price": 0.5618,
+          "storage": "237 GB NVMe SSD",
+          "net": "Up to 15 Gigabit"
+        },
+        "2xlarge": {
+          "vcpu": 8,
+          "mem": 128,
+          "price": 1.1235,
+          "storage": "474 GB NVMe SSD",
+          "net": "Up to 17 Gigabit"
+        },
+        "4xlarge": {
+          "vcpu": 16,
+          "mem": 256,
+          "price": 2.247,
+          "storage": "950 GB NVMe SSD",
+          "net": "Up to 17 Gigabit"
+        },
+        "12xlarge": {
+          "vcpu": 48,
+          "mem": 768,
+          "price": 6.7411,
+          "storage": "3 × 950 GB NVMe SSD",
+          "net": "25 Gigabit"
+        },
+        "24xlarge": {
+          "vcpu": 96,
+          "mem": 1536,
+          "price": 13.4822,
+          "storage": "3 × 1900 GB NVMe SSD",
+          "net": "50 Gigabit"
+        },
+        "48xlarge": {
+          "vcpu": 192,
+          "mem": 3072,
+          "price": 26.9645,
+          "storage": "3 × 3800 GB NVMe SSD",
+          "net": "100 Gigabit"
+        },
+        "metal-48xl": {
+          "vcpu": 192,
+          "mem": 3072,
+          "price": 26.9645,
+          "storage": "3 × 3800 GB NVMe SSD",
+          "net": "100 Gigabit"
+        }
+      },
+      "in": [
+        "us-east-1",
         "us-west-2"
       ]
     },

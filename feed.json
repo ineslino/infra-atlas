@@ -1,6 +1,30 @@
 {
-  "generated": "2026-11-25T17:01:19Z",
+  "generated": "2026-12-02T01:55:27Z",
   "entries": [
+    {
+      "ts": "2026-12-02",
+      "instrument": "ec2",
+      "kind": "family-added",
+      "text": "new family i9g"
+    },
+    {
+      "ts": "2026-12-02",
+      "instrument": "ec2",
+      "kind": "family-added",
+      "text": "new family i9ge"
+    },
+    {
+      "ts": "2026-12-02",
+      "instrument": "ec2",
+      "kind": "family-added",
+      "text": "new family x9g"
+    },
+    {
+      "ts": "2026-12-02",
+      "instrument": "ec2",
+      "kind": "family-added",
+      "text": "new family x9gd"
+    },
     {
       "ts": "2026-11-25",
       "instrument": "ec2",

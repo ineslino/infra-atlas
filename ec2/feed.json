@@ -1,7 +1,31 @@
 {
-  "generated": "2026-11-25T17:01:19Z",
+  "generated": "2026-12-02T01:55:27Z",
   "instrument": "ec2",
   "entries": [
+    {
+      "ts": "2026-12-02",
+      "instrument": "ec2",
+      "kind": "family-added",
+      "text": "new family i9g"
+    },
+    {
+      "ts": "2026-12-02",
+      "instrument": "ec2",
+      "kind": "family-added",
+      "text": "new family i9ge"
+    },
+    {
+      "ts": "2026-12-02",
+      "instrument": "ec2",
+      "kind": "family-added",
+      "text": "new family x9g"
+    },
+    {
+      "ts": "2026-12-02",
+      "instrument": "ec2",
+      "kind": "family-added",
+      "text": "new family x9gd"
+    },
     {
       "ts": "2026-11-25",
       "instrument": "ec2",
@@ -577,30 +601,6 @@
       "instrument": "ec2",
       "kind": "availability-added",
       "text": "m6in now in ap-south-2, sa-east-1"
-    },
-    {
-      "ts": "2026-07-22",
-      "instrument": "ec2",
-      "kind": "availability-added",
-      "text": "r6idn now in ca-central-1, eu-west-3"
-    },
-    {
-      "ts": "2026-07-22",
-      "instrument": "ec2",
-      "kind": "availability-added",
-      "text": "r6in now in ca-central-1, eu-west-3"
-    },
-    {
-      "ts": "2026-07-16",
-      "instrument": "ec2",
-      "kind": "availability-added",
-      "text": "g7e now in ap-south-1, eu-central-1, eu-north-1"
-    },
-    {
-      "ts": "2026-07-16",
-      "instrument": "ec2",
-      "kind": "availability-added",
-      "text": "r8i now in eu-central-2, eu-north-1"
     }
   ]
 }
