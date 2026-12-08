@@ -1,7 +1,13 @@
 {
-  "generated": "2026-12-02T01:55:27Z",
+  "generated": "2026-12-08T18:00:29Z",
   "instrument": "ec2",
   "entries": [
+    {
+      "ts": "2026-12-08",
+      "instrument": "ec2",
+      "kind": "availability-added",
+      "text": "u7in-16tb now in ap-southeast-6"
+    },
     {
       "ts": "2026-12-02",
       "instrument": "ec2",
@@ -595,12 +601,6 @@
       "instrument": "ec2",
       "kind": "availability-added",
       "text": "m6idn now in ap-south-2, sa-east-1"
-    },
-    {
-      "ts": "2026-07-22",
-      "instrument": "ec2",
-      "kind": "availability-added",
-      "text": "m6in now in ap-south-2, sa-east-1"
     }
   ]
 }
