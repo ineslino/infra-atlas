@@ -1,6 +1,12 @@
 {
-  "generated": "2026-12-08T18:00:29Z",
+  "generated": "2026-12-09T20:29:01Z",
   "entries": [
+    {
+      "ts": "2026-12-09",
+      "instrument": "ec2",
+      "kind": "availability-added",
+      "text": "g7e now in ap-southeast-2"
+    },
     {
       "ts": "2026-12-08",
       "instrument": "ec2",
