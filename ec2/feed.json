@@ -1,7 +1,13 @@
 {
-  "generated": "2026-12-09T20:29:01Z",
+  "generated": "2026-12-10T22:18:54Z",
   "instrument": "ec2",
   "entries": [
+    {
+      "ts": "2026-12-10",
+      "instrument": "ec2",
+      "kind": "availability-added",
+      "text": "p5e now in ap-south-1, us-east-1"
+    },
     {
       "ts": "2026-12-09",
       "instrument": "ec2",
@@ -595,12 +601,6 @@
       "instrument": "ec2",
       "kind": "availability-added",
       "text": "m8id now in eu-west-1"
-    },
-    {
-      "ts": "2026-07-22",
-      "instrument": "ec2",
-      "kind": "availability-added",
-      "text": "c6in now in ap-east-2"
     }
   ]
 }
