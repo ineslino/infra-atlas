@@ -1,7 +1,19 @@
 {
-  "generated": "2026-12-10T22:18:54Z",
+  "generated": "2026-12-11T23:10:57Z",
   "instrument": "ec2",
   "entries": [
+    {
+      "ts": "2026-12-11",
+      "instrument": "ec2",
+      "kind": "region-added",
+      "text": "new region sa-west-1"
+    },
+    {
+      "ts": "2026-12-11",
+      "instrument": "ec2",
+      "kind": "availability-added",
+      "text": "p5e now in ap-southeast-3"
+    },
     {
       "ts": "2026-12-10",
       "instrument": "ec2",
@@ -589,18 +601,6 @@
       "instrument": "ec2",
       "kind": "availability-added",
       "text": "i8ge now in ca-central-1, eu-west-2"
-    },
-    {
-      "ts": "2026-07-23",
-      "instrument": "ec2",
-      "kind": "availability-added",
-      "text": "m8a now in ap-south-2"
-    },
-    {
-      "ts": "2026-07-23",
-      "instrument": "ec2",
-      "kind": "availability-added",
-      "text": "m8id now in eu-west-1"
     }
   ]
 }
