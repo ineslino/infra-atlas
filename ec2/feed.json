@@ -1,7 +1,13 @@
 {
-  "generated": "2026-12-11T23:10:57Z",
+  "generated": "2026-12-15T01:16:04Z",
   "instrument": "ec2",
   "entries": [
+    {
+      "ts": "2026-12-15",
+      "instrument": "ec2",
+      "kind": "availability-added",
+      "text": "p5e now in eu-north-1, sa-east-1"
+    },
     {
       "ts": "2026-12-11",
       "instrument": "ec2",
@@ -595,12 +601,6 @@
       "instrument": "ec2",
       "kind": "availability-added",
       "text": "c7i now in ca-west-1, eu-south-1"
-    },
-    {
-      "ts": "2026-07-23",
-      "instrument": "ec2",
-      "kind": "availability-added",
-      "text": "i8ge now in ca-central-1, eu-west-2"
     }
   ]
 }

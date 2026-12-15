@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T23:10:57Z",
+  "generated": "2026-12-15T01:16:04Z",
   "source": "ec2instances.info (Vantage) — public dataset, no credentials",
   "currency": "USD",
   "priceRef": "us-east-1",
@@ -11273,7 +11273,9 @@
         "ap-south-1",
         "ap-southeast-2",
         "ap-southeast-3",
+        "eu-north-1",
         "eu-west-2",
+        "sa-east-1",
         "us-east-1",
         "us-east-2",
         "us-west-2"
