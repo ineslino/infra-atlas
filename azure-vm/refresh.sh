@@ -29,7 +29,7 @@ need python3
 
 echo "▸ Fetching Azure Retail Prices + regenerating data.json…"
 python3 - <<'PYEOF'
-import re, json, sys, datetime, urllib.request, urllib.parse
+import re, json, sys, datetime, email.utils, time, urllib.error, urllib.request, urllib.parse
 
 with open('index.html', encoding='utf-8') as f:
     html = f.read()
@@ -48,6 +48,48 @@ def extract(name):
 regions  = extract("REGIONS")
 families = extract("FAMILIES")
 
+def retry_delay(retry_after):
+    """Return the number of seconds requested by a Retry-After header."""
+    if not retry_after:
+        return None
+    retry_after = retry_after.strip()
+    if re.fullmatch(r"[0-9]+", retry_after):
+        try:
+            return int(retry_after)
+        except ValueError:
+            return None
+    try:
+        retry_at = email.utils.parsedate_to_datetime(retry_after)
+    except (ValueError, TypeError, OverflowError):
+        return None
+    if retry_at.tzinfo is None:
+        retry_at = retry_at.replace(tzinfo=datetime.timezone.utc)
+    return max(0, (retry_at - datetime.datetime.now(datetime.timezone.utc)).total_seconds())
+
+def fetch_page(req):
+    # Retry only throttling, and never retry early if Azure asks us to wait
+    # longer than this job can reasonably spend on a single page.
+    max_attempts = 5
+    remaining_wait = 120
+    for attempt in range(1, max_attempts + 1):
+        try:
+            with urllib.request.urlopen(req, timeout=60) as response:
+                return json.load(response)
+        except urllib.error.HTTPError as error:
+            if error.code != 429 or attempt == max_attempts:
+                raise
+            delay = retry_delay(error.headers.get("Retry-After") if error.headers else None)
+            if delay is None:
+                delay = 2 ** attempt
+            if delay > remaining_wait:
+                print("  ! Azure API returned HTTP 429; Retry-After exceeds this page's retry budget.", file=sys.stderr)
+                raise
+            error.close()
+            remaining_wait -= delay
+            print(f"  ! Azure API returned HTTP 429; retrying page in {delay:.1f}s ({attempt + 1}/{max_attempts}).",
+                  file=sys.stderr, flush=True)
+            time.sleep(delay)
+
 # ── Fetch the Azure Retail Prices API (paginated) ──
 REF = "westeurope"
 flt = (f"serviceName eq 'Virtual Machines' and armRegionName eq '{REF}' "
@@ -58,8 +100,7 @@ prices = {}   # armSkuName -> lowest retailPrice (base Linux, non-Spot)
 pages = 0
 while url:
     req = urllib.request.Request(url, headers={"User-Agent": "infra-atlas-refresh"})
-    with urllib.request.urlopen(req, timeout=60) as r:
-        doc = json.load(r)
+    doc = fetch_page(req)
     for it in doc.get("Items", []):
         if "Windows" in (it.get("productName") or ""):
             continue
