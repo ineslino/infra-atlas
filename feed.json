@@ -1,6 +1,18 @@
 {
-  "generated": "2026-12-15T01:16:04Z",
+  "generated": "2026-12-17T12:46:15Z",
   "entries": [
+    {
+      "ts": "2026-12-17",
+      "instrument": "ec2",
+      "kind": "availability-added",
+      "text": "m8a now in eu-north-1"
+    },
+    {
+      "ts": "2026-12-17",
+      "instrument": "ec2",
+      "kind": "availability-added",
+      "text": "u7i-8tb now in ap-southeast-7"
+    },
     {
       "ts": "2026-12-15",
       "instrument": "ec2",
