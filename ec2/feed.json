@@ -1,7 +1,43 @@
 {
-  "generated": "2026-12-17T12:46:15Z",
+  "generated": "2026-12-18T12:24:09Z",
   "instrument": "ec2",
   "entries": [
+    {
+      "ts": "2026-12-18",
+      "instrument": "ec2",
+      "kind": "availability-added",
+      "text": "c9g now in ap-south-1"
+    },
+    {
+      "ts": "2026-12-18",
+      "instrument": "ec2",
+      "kind": "availability-added",
+      "text": "c9gd now in ap-south-1"
+    },
+    {
+      "ts": "2026-12-18",
+      "instrument": "ec2",
+      "kind": "availability-added",
+      "text": "g7 now in 4 regions (ap-northeast-1, ap-northeast-2, ca-central-1…)"
+    },
+    {
+      "ts": "2026-12-18",
+      "instrument": "ec2",
+      "kind": "availability-added",
+      "text": "m8a now in eu-west-2"
+    },
+    {
+      "ts": "2026-12-18",
+      "instrument": "ec2",
+      "kind": "availability-added",
+      "text": "m9g now in ap-south-1"
+    },
+    {
+      "ts": "2026-12-18",
+      "instrument": "ec2",
+      "kind": "availability-added",
+      "text": "m9gd now in ap-south-1"
+    },
     {
       "ts": "2026-12-17",
       "instrument": "ec2",
@@ -565,42 +601,6 @@
       "instrument": "ec2",
       "kind": "availability-added",
       "text": "m8g now in ap-east-2, mx-central-1"
-    },
-    {
-      "ts": "2026-08-04",
-      "instrument": "ec2",
-      "kind": "availability-added",
-      "text": "i7i now in ap-southeast-7, il-central-1"
-    },
-    {
-      "ts": "2026-08-04",
-      "instrument": "ec2",
-      "kind": "availability-added",
-      "text": "i8g now in ap-southeast-3, eu-west-3"
-    },
-    {
-      "ts": "2026-07-28",
-      "instrument": "ec2",
-      "kind": "availability-added",
-      "text": "c7i-flex now in eu-south-1"
-    },
-    {
-      "ts": "2026-07-28",
-      "instrument": "ec2",
-      "kind": "availability-added",
-      "text": "g5 now in eu-south-2, eu-west-3"
-    },
-    {
-      "ts": "2026-07-24",
-      "instrument": "ec2",
-      "kind": "availability-added",
-      "text": "u7in-16tb now in sa-east-1"
-    },
-    {
-      "ts": "2026-07-24",
-      "instrument": "ec2",
-      "kind": "availability-added",
-      "text": "u7in-24tb now in eu-west-1"
     }
   ]
 }

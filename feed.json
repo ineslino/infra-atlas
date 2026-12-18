@@ -1,6 +1,42 @@
 {
-  "generated": "2026-12-17T12:46:15Z",
+  "generated": "2026-12-18T12:24:09Z",
   "entries": [
+    {
+      "ts": "2026-12-18",
+      "instrument": "ec2",
+      "kind": "availability-added",
+      "text": "c9g now in ap-south-1"
+    },
+    {
+      "ts": "2026-12-18",
+      "instrument": "ec2",
+      "kind": "availability-added",
+      "text": "c9gd now in ap-south-1"
+    },
+    {
+      "ts": "2026-12-18",
+      "instrument": "ec2",
+      "kind": "availability-added",
+      "text": "g7 now in 4 regions (ap-northeast-1, ap-northeast-2, ca-central-1…)"
+    },
+    {
+      "ts": "2026-12-18",
+      "instrument": "ec2",
+      "kind": "availability-added",
+      "text": "m8a now in eu-west-2"
+    },
+    {
+      "ts": "2026-12-18",
+      "instrument": "ec2",
+      "kind": "availability-added",
+      "text": "m9g now in ap-south-1"
+    },
+    {
+      "ts": "2026-12-18",
+      "instrument": "ec2",
+      "kind": "availability-added",
+      "text": "m9gd now in ap-south-1"
+    },
     {
       "ts": "2026-12-17",
       "instrument": "ec2",
