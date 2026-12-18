@@ -6,7 +6,55 @@
     <atom:link href="https://infraatlas.dev/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A neutral, sourced changelog of cloud infrastructure — new instance families, regions, withdrawals and price moves across AWS, Azure, GCP, OCI and OVHcloud.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>AWS EC2 · c9g now in ap-south-1</title>
+      <link>https://infraatlas.dev/ec2/</link>
+      <guid isPermaLink="false">0cfd47c14d9a31b887f241d79a45e9ff</guid>
+      <category>availability-added</category>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description>AWS EC2 · c9g now in ap-south-1</description>
+    </item>
+    <item>
+      <title>AWS EC2 · c9gd now in ap-south-1</title>
+      <link>https://infraatlas.dev/ec2/</link>
+      <guid isPermaLink="false">6a22b009e1a444322139a02726944b6d</guid>
+      <category>availability-added</category>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description>AWS EC2 · c9gd now in ap-south-1</description>
+    </item>
+    <item>
+      <title>AWS EC2 · g7 now in 4 regions (ap-northeast-1, ap-northeast-2, ca-central-1…)</title>
+      <link>https://infraatlas.dev/ec2/</link>
+      <guid isPermaLink="false">d327a8b92d13aa1ba0d51bde1a43ff9d</guid>
+      <category>availability-added</category>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description>AWS EC2 · g7 now in 4 regions (ap-northeast-1, ap-northeast-2, ca-central-1…)</description>
+    </item>
+    <item>
+      <title>AWS EC2 · m8a now in eu-west-2</title>
+      <link>https://infraatlas.dev/ec2/</link>
+      <guid isPermaLink="false">5682a5ad95c0f75c0d3520a0448891d5</guid>
+      <category>availability-added</category>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description>AWS EC2 · m8a now in eu-west-2</description>
+    </item>
+    <item>
+      <title>AWS EC2 · m9g now in ap-south-1</title>
+      <link>https://infraatlas.dev/ec2/</link>
+      <guid isPermaLink="false">1dff61b73f5518ecadb249b27a86d1c9</guid>
+      <category>availability-added</category>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description>AWS EC2 · m9g now in ap-south-1</description>
+    </item>
+    <item>
+      <title>AWS EC2 · m9gd now in ap-south-1</title>
+      <link>https://infraatlas.dev/ec2/</link>
+      <guid isPermaLink="false">ec2bf510b51c5f88e8568d4ff4c9e123</guid>
+      <category>availability-added</category>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description>AWS EC2 · m9gd now in ap-south-1</description>
+    </item>
     <item>
       <title>AWS EC2 · m8a now in eu-north-1</title>
       <link>https://infraatlas.dev/ec2/</link>
