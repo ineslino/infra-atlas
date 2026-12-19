@@ -1,7 +1,13 @@
 {
-  "generated": "2026-12-18T12:24:09Z",
+  "generated": "2026-12-19T11:47:30Z",
   "instrument": "ec2",
   "entries": [
+    {
+      "ts": "2026-12-19",
+      "instrument": "ec2",
+      "kind": "availability-added",
+      "text": "p5 now in 4 regions (af-south-1, eu-central-2, eu-south-1…)"
+    },
     {
       "ts": "2026-12-18",
       "instrument": "ec2",
@@ -595,12 +601,6 @@
       "instrument": "ec2",
       "kind": "availability-added",
       "text": "r8i-flex now in eu-south-1"
-    },
-    {
-      "ts": "2026-08-06",
-      "instrument": "ec2",
-      "kind": "availability-added",
-      "text": "m8g now in ap-east-2, mx-central-1"
     }
   ]
 }
