@@ -1,7 +1,13 @@
 {
-  "generated": "2026-12-19T11:47:30Z",
+  "generated": "2026-12-22T13:48:30Z",
   "instrument": "ec2",
   "entries": [
+    {
+      "ts": "2026-12-22",
+      "instrument": "ec2",
+      "kind": "availability-added",
+      "text": "m7a now in me-central-1"
+    },
     {
       "ts": "2026-12-19",
       "instrument": "ec2",
@@ -595,12 +601,6 @@
       "instrument": "ec2",
       "kind": "availability-added",
       "text": "r8i now in eu-south-1"
-    },
-    {
-      "ts": "2026-08-07",
-      "instrument": "ec2",
-      "kind": "availability-added",
-      "text": "r8i-flex now in eu-south-1"
     }
   ]
 }
