@@ -6,7 +6,15 @@
     <atom:link href="https://infraatlas.dev/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A neutral, sourced changelog of cloud infrastructure — new instance families, regions, withdrawals and price moves across AWS, Azure, GCP, OCI and OVHcloud.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>AWS EC2 · m7a now in me-central-1</title>
+      <link>https://infraatlas.dev/ec2/</link>
+      <guid isPermaLink="false">cdec450b8ead59e590d643db3df3ba60</guid>
+      <category>availability-added</category>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <description>AWS EC2 · m7a now in me-central-1</description>
+    </item>
     <item>
       <title>AWS EC2 · p5 now in 4 regions (af-south-1, eu-central-2, eu-south-1…)</title>
       <link>https://infraatlas.dev/ec2/</link>
