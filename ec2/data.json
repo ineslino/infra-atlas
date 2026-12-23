@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T13:48:30Z",
+  "generated": "2026-12-23T13:30:05Z",
   "source": "ec2instances.info (Vantage) — public dataset, no credentials",
   "currency": "USD",
   "priceRef": "us-east-1",
@@ -3684,11 +3684,14 @@
         "ap-southeast-2",
         "ap-southeast-5",
         "eu-central-1",
+        "eu-north-1",
         "eu-south-2",
         "eu-west-1",
+        "eu-west-2",
         "sa-east-1",
         "us-east-1",
         "us-east-2",
+        "us-west-1",
         "us-west-2"
       ]
     },
@@ -10668,8 +10671,11 @@
         "ap-southeast-5",
         "ca-central-1",
         "eu-central-1",
+        "eu-north-1",
         "eu-south-2",
         "eu-west-1",
+        "eu-west-2",
+        "eu-west-3",
         "sa-east-1",
         "us-east-1",
         "us-east-2",

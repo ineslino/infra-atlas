@@ -1,7 +1,19 @@
 {
-  "generated": "2026-12-22T13:48:30Z",
+  "generated": "2026-12-23T13:30:05Z",
   "instrument": "ec2",
   "entries": [
+    {
+      "ts": "2026-12-23",
+      "instrument": "ec2",
+      "kind": "availability-added",
+      "text": "c9g now in eu-north-1, eu-west-2, us-west-1"
+    },
+    {
+      "ts": "2026-12-23",
+      "instrument": "ec2",
+      "kind": "availability-added",
+      "text": "m9g now in eu-north-1, eu-west-2, eu-west-3"
+    },
     {
       "ts": "2026-12-22",
       "instrument": "ec2",
@@ -589,18 +601,6 @@
       "instrument": "ec2",
       "kind": "availability-added",
       "text": "u7in-24tb now in sa-east-1"
-    },
-    {
-      "ts": "2026-08-07",
-      "instrument": "ec2",
-      "kind": "availability-added",
-      "text": "g7 now in eu-south-2"
-    },
-    {
-      "ts": "2026-08-07",
-      "instrument": "ec2",
-      "kind": "availability-added",
-      "text": "r8i now in eu-south-1"
     }
   ]
 }
