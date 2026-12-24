@@ -1,6 +1,12 @@
 {
-  "generated": "2026-12-23T13:30:05Z",
+  "generated": "2026-12-24T13:37:52Z",
   "entries": [
+    {
+      "ts": "2026-12-24",
+      "instrument": "ec2",
+      "kind": "availability-added",
+      "text": "8 families gained regions (12 region changes)"
+    },
     {
       "ts": "2026-12-23",
       "instrument": "ec2",
