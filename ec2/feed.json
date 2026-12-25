@@ -1,7 +1,13 @@
 {
-  "generated": "2026-12-24T13:37:52Z",
+  "generated": "2026-12-25T13:28:23Z",
   "instrument": "ec2",
   "entries": [
+    {
+      "ts": "2026-12-25",
+      "instrument": "ec2",
+      "kind": "availability-added",
+      "text": "c7i-flex now in il-central-1"
+    },
     {
       "ts": "2026-12-24",
       "instrument": "ec2",
@@ -595,12 +601,6 @@
       "instrument": "ec2",
       "kind": "availability-added",
       "text": "r8i-flex now in ca-west-1"
-    },
-    {
-      "ts": "2026-08-11",
-      "instrument": "ec2",
-      "kind": "availability-added",
-      "text": "r8a now in ca-central-1"
     }
   ]
 }

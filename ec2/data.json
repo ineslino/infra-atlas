@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T13:37:52Z",
+  "generated": "2026-12-25T13:28:23Z",
   "source": "ec2instances.info (Vantage) — public dataset, no credentials",
   "currency": "USD",
   "priceRef": "us-east-1",
@@ -2361,6 +2361,7 @@
         "eu-west-1",
         "eu-west-2",
         "eu-west-3",
+        "il-central-1",
         "me-central-1",
         "mx-central-1",
         "sa-east-1",
